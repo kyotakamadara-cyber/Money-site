@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>KGB – Logo, affiche et site internet</title>
+<meta name="description" content="Création de logos, affiches, sites internet et vidéos. Décrivez votre projet et recevez votre création directement sur WhatsApp.">
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#accueil" aria-label="KGB Design, accueil"><img src="logo.png" alt="KGB Design" width="40" height="55"></a>
+  <nav aria-label="Navigation">
+    <a href="#services">Services</a><a href="#etapes">Comment ça marche</a><a href="#commande" class="pill">Commander</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <div class="wrap">
+    <p class="kicker">Logo, affiche et site internet</p>
+    <h1>Votre projet digital, créé avec soin et livré sur WhatsApp.</h1>
+    <p class="lead">Logos, affiches, sites internet, vidéos : décrivez ce que vous voulez, envoyez vos photos, et je vous renvoie votre création directement par WhatsApp.</p>
+    <div class="cta">
+      <a class="btn" href="#commande">Commander maintenant</a>
+      <a class="btn ghost" href="#services">Voir les services</a>
+    </div>
+  </div>
+  <img class="mark" src="logo.png" alt="" width="200" height="275">
+</section>
+
+<section id="services" class="wrap block">
+  <h2>Ce que je crée pour vous</h2>
+  <ul class="services">
+    <li><div><h3>Logos</h3><p>Une identité simple et reconnaissable pour votre boutique, équipe, église, marque ou chaîne.</p></div><button data-pick="logo">Demander un logo</button></li>
+    <li><div><h3>Affiches</h3><p>Concours, événements, promotions, anniversaires : une affiche claire qui attire l’œil.</p></div><button data-pick="affiche">Demander une affiche</button></li>
+    <li><div><h3>Sites internet</h3><p>Site vitrine, boutique avec commande WhatsApp, vente de formations, portfolio.</p></div><button data-pick="site">Demander un site</button></li>
+    <li><div><h3>Vidéos</h3><p>Pubs, vidéos promo, tutoriels et montages pour TikTok et YouTube.</p></div><button data-pick="video">Demander une vidéo</button></li>
+    <li><div><h3>Autre projet digital</h3><p>Un besoin différent ? Décrivez-le, on trouve la solution ensemble.</p></div><button data-pick="autre">Me contacter</button></li>
+  </ul>
+</section>
+
+<section id="etapes" class="steps">
+  <div class="wrap">
+    <h2>Comment ça marche</h2>
+    <ol>
+      <li><strong>Remplissez le formulaire.</strong> Choisissez le service et donnez les détails.</li>
+      <li><strong>Ajoutez vos photos.</strong> Logo existant, portrait, produits : tout ce qui sert à la création.</li>
+      <li><strong>Envoyez sur WhatsApp.</strong> Votre demande arrive directement chez moi.</li>
+      <li><strong>Recevez votre création.</strong> Je vous la renvoie par WhatsApp, avec les retouches si besoin.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="commande" class="wrap block">
+  <h2>Faire une demande</h2>
+  <form id="orderForm" novalidate>
+    <fieldset class="choose">
+      <legend>Quel service voulez-vous ?</legend>
+      <label><input type="radio" name="service" value="logo" checked><span>Logo</span></label>
+      <label><input type="radio" name="service" value="affiche"><span>Affiche</span></label>
+      <label><input type="radio" name="service" value="site"><span>Site internet</span></label>
+      <label><input type="radio" name="service" value="video"><span>Vidéo</span></label>
+      <label><input type="radio" name="service" value="autre"><span>Autre</span></label>
+    </fieldset>
+
+    <div class="grid">
+      <label>Votre nom <input name="Nom du client" required maxlength="80" autocomplete="name"></label>
+      <label>Délai souhaité
+        <select name="Délai souhaité"><option>Pas pressé</option><option>Cette semaine</option><option>Urgent (24 à 48 h)</option></select>
+      </label>
+    </div>
+
+    <fieldset data-service="logo" class="panel">
+      <legend>Détails du logo</legend>
+      <div class="grid">
+        <label>Nom à écrire sur le logo <input name="Nom sur le logo" required maxlength="80"></label>
+        <label>Domaine d’activité <input name="Domaine d’activité" maxlength="100" placeholder="Boutique, gaming, église, mode…"></label>
+        <label>Modèle souhaité
+          <select name="Modèle de logo"><option>Moderne</option><option>Gaming</option><option>Luxe et élégant</option><option>Minimaliste</option><option>Mascotte</option><option>Je ne sais pas</option></select>
+        </label>
+        <label>Couleurs souhaitées <input name="Couleurs" maxlength="100" placeholder="Bleu et or…"></label>
+      </div>
+      <label>Autres informations sur le logo <textarea name="Informations logo" rows="4" maxlength="800" placeholder="Slogan, symbole voulu, logos que vous aimez…"></textarea></label>
+    </fieldset>
+
+    <fieldset data-service="affiche" class="panel" hidden disabled>
+      <legend>Détails de l’affiche</legend>
+      <div class="grid">
+        <label>Type d’affiche
+          <select name="Type d’affiche"><option>Concours</option><option>Événement</option><option>Promotion</option><option>Anniversaire</option><option>Association ou église</option><option>Autre</option></select>
+        </label>
+        <label>Titre de l’affiche <input name="Titre de l’affiche" required maxlength="120"></label>
+        <label>Date et lieu <input name="Date et lieu" maxlength="120"></label>
+        <label>Couleurs et style <input name="Couleurs et style" maxlength="100"></label>
+      </div>
+      <label>Textes à mettre sur l’affiche <textarea name="Textes de l’affiche" rows="4" maxlength="800" placeholder="Prix, contacts, conditions, programme…"></textarea></label>
+    </fieldset>
+
+    <fieldset data-service="site" class="panel" hidden disabled>
+      <legend>Détails du site</legend>
+      <div class="grid">
+        <label>Type de site
+          <select name="Type de site"><option>Site vitrine</option><option>Boutique avec commande WhatsApp</option><option>Vente de formations</option><option>Portfolio</option><option>Autre</option></select>
+        </label>
+        <label>Nom du projet <input name="Nom du projet" required maxlength="100"></label>
+      </div>
+      <label>Pages et fonctionnalités voulues <textarea name="Informations site" rows="4" maxlength="800" placeholder="Accueil, produits, formulaire, galerie…"></textarea></label>
+      <label>Un site que vous aimez (facultatif) <input name="Site exemple" maxlength="150"></label>
+    </fieldset>
+
+    <fieldset data-service="video" class="panel" hidden disabled>
+      <legend>Détails de la vidéo</legend>
+      <div class="grid">
+        <label>Type de vidéo
+          <select name="Type de vidéo"><option>Pub</option><option>Vidéo promo</option><option>Tutoriel</option><option>Montage TikTok / YouTube</option><option>Autre</option></select>
+        </label>
+        <label>Durée souhaitée <input name="Durée" maxlength="40" placeholder="30 secondes, 1 minute…"></label>
+      </div>
+      <label>Description de la vidéo <textarea name="Informations vidéo" rows="4" maxlength="800" required></textarea></label>
+    </fieldset>
+
+    <fieldset data-service="autre" class="panel" hidden disabled>
+      <legend>Votre demande</legend>
+      <label>Décrivez votre besoin <textarea name="Demande" rows="5" maxlength="800" required></textarea></label>
+    </fieldset>
+
+    <div class="upload">
+      <label for="photos">Photos à importer (facultatif)</label>
+      <input id="photos" type="file" accept="image/png,image/jpeg,image/webp" multiple>
+      <p class="hint">5 photos maximum, 8 Mo chacune. Elles seront envoyées avec votre demande sur WhatsApp.</p>
+      <ul id="fileList" aria-live="polite"></ul>
+    </div>
+
+    <button class="btn wa" type="submit">Envoyer ma demande sur WhatsApp</button>
+    <p id="status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>KGB</strong> – Logo, affiche et site internet<br><span>Côte d’Ivoire</span></div>
+    <a href="https://wa.me/2250702236849" target="_blank" rel="noopener noreferrer">WhatsApp : +225 07 02 23 68 49</a>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/2250702236849?text=Bonjour%20KGB%2C%20j%E2%80%99ai%20un%20projet." target="_blank" rel="noopener noreferrer" aria-label="Écrire sur WhatsApp">WhatsApp</a>
+<script src="script.js"></script>
+</body>
+</html>
