@@ -24,7 +24,7 @@ h1,h2,h3{font-family:'Bricolage Grotesque','DM Sans',sans-serif;line-height:1.1;
 .block{padding-top:64px;padding-bottom:20px}
 h2{font-size:clamp(1.6rem,4.5vw,2.3rem);font-weight:800;margin-bottom:24px}
 .services{list-style:none;margin:0;padding:0}
-.services li{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
+.services li{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:20px 0;border-top:1px solid var(--line);transition:padding-left .25s}.services li>div{flex:1 1 240px}.services li:hover{padding-left:8px}
 .services li:last-child{border-bottom:1px solid var(--line)}
 .services h3{font-size:1.35rem;margin-bottom:4px}
 .services p{margin:0;color:var(--mut);max-width:36em}
@@ -63,4 +63,34 @@ footer{margin-top:64px;background:var(--ink);color:#DCDCF5;padding:32px 0}
 .float{position:fixed;right:16px;bottom:16px;z-index:6;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:99px;box-shadow:0 6px 18px #0003}
 @media(min-width:900px){.mark{display:block;position:absolute;right:40px;top:50%;transform:translateY(-50%);width:200px;height:auto;background:#fff;border-radius:22px;padding:14px}}
 @media(min-width:700px){.top nav a:not(.pill){display:inline}.grid{grid-template-columns:1fr 1fr}.steps ol{grid-template-columns:repeat(4,1fr)}.btn.wa{width:auto}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+.emo{display:inline-block}
+.wave{transform-origin:70% 70%;animation:wave 2.4s ease-in-out infinite}
+.rocket{animation:rocket 3s ease-in-out infinite}
+.hero .wrap>*{animation:rise .7s both}
+.hero .wrap>:nth-child(2){animation-delay:.1s}.hero .wrap>:nth-child(3){animation-delay:.2s}.hero .wrap>:nth-child(4){animation-delay:.3s}
+.floaters span{position:absolute;font-size:2rem;opacity:.35;animation:float 6s ease-in-out infinite}
+.floaters span:nth-child(1){right:8%;top:12%}
+.floaters span:nth-child(2){right:28%;bottom:10%;animation-delay:-1s}
+.floaters span:nth-child(3){left:4%;bottom:6%;animation-delay:-2s}
+.floaters span:nth-child(4){right:4%;bottom:30%;animation-delay:-3s}
+.floaters span:nth-child(5){left:46%;top:6%;animation-delay:-4s}
+.floaters span:nth-child(6){right:18%;top:40%;animation-delay:-5s}
+.ico{flex:none;width:56px;height:56px;border-radius:16px;background:var(--amber);display:grid;place-items:center;font-size:1.7rem}
+.ico-logo,.ico-video{animation:pulse 2.4s ease-in-out infinite}
+.ico-affiche{animation:sway 3s ease-in-out infinite}
+.ico-site{animation:bob 2.2s ease-in-out infinite}
+.ico-autre{animation:twinkle 2.8s ease-in-out infinite}
+.services li:hover .ico{animation-duration:.8s}
+.btn{transition:transform .2s}.btn:hover{transform:translateY(-3px)}
+.float{animation:bob 2.4s ease-in-out infinite}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(16deg)}20%,40%{transform:rotate(-10deg)}50%{transform:rotate(8deg)}}
+@keyframes rocket{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-6px)}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-14px) rotate(6deg)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+@keyframes sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes twinkle{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.12) rotate(12deg)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
